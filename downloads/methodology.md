@@ -286,6 +286,6 @@ Clutch Response Events remain descriptive counts rather than a success-rate deno
 
 ### sCDCR validation interpretation
 
-The trailing sCDCR rank-stability criteria passed for this snapshot; publication still retains the separately reported predictive checks. This trailing-scope audit does not establish reference-rank invariance for overall rankings or every historical trajectory snapshot. Point-estimate ranks are uncertain; retain observed CDCR and uncertainty intervals. Mixed predictive scores do not permit predictive improvement claims. Predictive improvement claims are prohibited. The site therefore does not claim that sCDCR improves prediction. Modern-era versus pooled trailing rank Spearman: 0.9999999999999998.
+The trailing sCDCR rank-stability criteria passed for this snapshot; publication still retains the separately reported predictive checks. This trailing-scope audit does not establish reference-rank invariance for overall rankings or every historical trajectory snapshot. Point-estimate ranks are uncertain; retain observed CDCR and uncertainty intervals. Mixed predictive scores do not permit predictive improvement claims. Both predeclared predictive scores passed for the assessed scope. Modern-era versus pooled trailing rank Spearman: 1.
 
 Scientific flags are retained in sdcr_sensitivity_summary.json and publication_policy.json. This separately versioned publication policy does not change methodology v1.2.
