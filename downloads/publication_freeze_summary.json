@@ -2,12 +2,12 @@
   "analysis": "Methodology v1.2 locked viable-opportunity rebuild",
   "freeze_date": "2026-09-30",
   "methodology_version": "1.2",
-  "study_window": "1999 through 2026-12-19",
+  "study_window": "1999 through 2026-12-20",
   "public_study_window": "1999 through the completion of Week 15 of the 2026 season",
-  "source_latest_game_date": "2026-12-19",
+  "source_latest_game_date": "2026-12-20",
   "source_latest_week": 15,
-  "requested_through_date": "2026-12-19",
-  "publication_status": "CORE_VALIDATED_TRAILING_SDCR_EXPLORATORY",
+  "requested_through_date": "2026-12-20",
+  "publication_status": "CORE_VALIDATED_WITH_SCOPED_SDCR_VALIDATION",
   "publication_policy": {
     "policy_version": "CFR-PUBLICATION-1.1",
     "adopted_after_run": {
@@ -19,28 +19,26 @@
     "approval_date": "2026-10-05",
     "post_result_policy_amendment": true,
     "core_publication_allowed": true,
-    "reference_sensitivity_exception_applied": true,
-    "failed_rank_criteria": [
-      "reference_rank_invariant"
-    ],
+    "reference_sensitivity_exception_applied": false,
+    "failed_rank_criteria": [],
     "scientific_readiness_flags": {
       "bucket_rank_spearman_ge_0_90": true,
       "spline_rank_spearman_ge_0_90": true,
       "half_sigma_rank_spearman_ge_0_90": true,
       "double_sigma_rank_spearman_ge_0_90": true,
       "all_variant_top10_overlap_ge_7": true,
-      "reference_rank_invariant": false,
+      "reference_rank_invariant": true,
       "heldout_qb_effect_brier_not_worse": true,
       "heldout_qb_effect_logloss_not_worse": true,
-      "all_pass": false
+      "all_pass": true
     },
-    "scientific_rank_stability_pass": false,
-    "scientific_all_flags_pass": false,
+    "scientific_rank_stability_pass": true,
+    "scientific_all_flags_pass": true,
     "predictive_claim_allowed": true,
     "predictive_increment_status": "SUPPORTED_ON_BOTH_PREDECLARED_SCORES",
     "assessment_scope": "trailing",
     "sdcr_roles": {
-      "trailing": "exploratory",
+      "trailing": "descriptive_with_uncertainty",
       "overall": "reference_sensitivity_not_assessed_by_trailing_audit"
     },
     "reference_sensitivity": {
@@ -51,13 +49,13 @@
       },
       "equal_qb": {
         "rank_spearman_vs_pooled": 1.0,
-        "mean_abs_sdcr_shift_pp": 0.40219502424497183,
-        "max_abs_sdcr_shift_pp": 0.42107131024532407
+        "mean_abs_sdcr_shift_pp": 0.3915863013564535,
+        "max_abs_sdcr_shift_pp": 0.4092475706743741
       },
       "modern_2020_2026": {
-        "rank_spearman_vs_pooled": 0.9999600925852025,
-        "mean_abs_sdcr_shift_pp": 2.7365102352454764,
-        "max_abs_sdcr_shift_pp": 2.857535712383658
+        "rank_spearman_vs_pooled": 1.0,
+        "mean_abs_sdcr_shift_pp": 2.7826552145397536,
+        "max_abs_sdcr_shift_pp": 2.8961775336082667
       }
     },
     "reference_rank_evidence": {
@@ -65,1015 +63,1015 @@
         {
           "qb_id": "00-0001361",
           "rank": 52,
-          "sdcr_pct": 32.441065098701486
+          "sdcr_pct": 32.58657358209215
         },
         {
           "qb_id": "00-0001823",
-          "rank": 23,
-          "sdcr_pct": 33.95326200499152
+          "rank": 24,
+          "sdcr_pct": 33.98342950033626
         },
         {
           "qb_id": "00-0002110",
           "rank": 67,
-          "sdcr_pct": 30.732499698164894
+          "sdcr_pct": 31.007087742485318
         },
         {
           "qb_id": "00-0003292",
-          "rank": 50,
-          "sdcr_pct": 32.589703915496834
+          "rank": 51,
+          "sdcr_pct": 32.718437038087345
         },
         {
           "qb_id": "00-0004161",
-          "rank": 10,
-          "sdcr_pct": 35.02278322112438
+          "rank": 9,
+          "sdcr_pct": 34.96860864757088
         },
         {
           "qb_id": "00-0005106",
           "rank": 29,
-          "sdcr_pct": 33.74901371364447
+          "sdcr_pct": 33.79740054208193
         },
         {
           "qb_id": "00-0005741",
           "rank": 13,
-          "sdcr_pct": 34.61959533715788
+          "sdcr_pct": 34.59822274395
         },
         {
           "qb_id": "00-0005755",
           "rank": 65,
-          "sdcr_pct": 31.220734321111355
+          "sdcr_pct": 31.457644462364883
         },
         {
           "qb_id": "00-0006355",
           "rank": 8,
-          "sdcr_pct": 35.028653240972886
+          "sdcr_pct": 34.98659696342836
         },
         {
           "qb_id": "00-0006423",
           "rank": 25,
-          "sdcr_pct": 33.92608257183158
+          "sdcr_pct": 33.96233594598107
         },
         {
           "qb_id": "00-0007091",
           "rank": 57,
-          "sdcr_pct": 31.84148548573954
+          "sdcr_pct": 32.03331429489337
         },
         {
           "qb_id": "00-0008442",
           "rank": 58,
-          "sdcr_pct": 31.698995096742088
+          "sdcr_pct": 31.90330389219882
         },
         {
           "qb_id": "00-0009311",
           "rank": 53,
-          "sdcr_pct": 32.43164871829721
+          "sdcr_pct": 32.57667467437523
         },
         {
           "qb_id": "00-0010346",
           "rank": 6,
-          "sdcr_pct": 35.16822755939324
+          "sdcr_pct": 35.11504951445197
         },
         {
           "qb_id": "00-0011022",
           "rank": 64,
-          "sdcr_pct": 31.246768662858514
+          "sdcr_pct": 31.472382244639736
         },
         {
           "qb_id": "00-0011024",
-          "rank": 18,
-          "sdcr_pct": 34.13944544107447
+          "rank": 17,
+          "sdcr_pct": 34.15263816513746
         },
         {
           "qb_id": "00-0013042",
           "rank": 48,
-          "sdcr_pct": 32.75786469264537
+          "sdcr_pct": 32.87891608304277
         },
         {
           "qb_id": "00-0017200",
           "rank": 61,
-          "sdcr_pct": 31.590755919363893
+          "sdcr_pct": 31.80132463622488
         },
         {
           "qb_id": "00-0019559",
           "rank": 45,
-          "sdcr_pct": 32.91667506448236
+          "sdcr_pct": 33.02846694061973
         },
         {
           "qb_id": "00-0019596",
           "rank": 3,
-          "sdcr_pct": 36.095411849404165
+          "sdcr_pct": 35.983445038395246
         },
         {
           "qb_id": "00-0019599",
           "rank": 30,
-          "sdcr_pct": 33.71708222391171
+          "sdcr_pct": 33.77030259234724
         },
         {
           "qb_id": "00-0020245",
           "rank": 14,
-          "sdcr_pct": 34.54451478225482
+          "sdcr_pct": 34.5256883079294
         },
         {
           "qb_id": "00-0020531",
-          "rank": 9,
-          "sdcr_pct": 35.024498299359216
+          "rank": 10,
+          "sdcr_pct": 34.95840413528193
         },
         {
           "qb_id": "00-0020608",
           "rank": 55,
-          "sdcr_pct": 32.16046809056599
+          "sdcr_pct": 32.32610998551341
         },
         {
           "qb_id": "00-0021206",
           "rank": 47,
-          "sdcr_pct": 32.89147220972798
+          "sdcr_pct": 33.002928385714256
         },
         {
           "qb_id": "00-0021231",
           "rank": 44,
-          "sdcr_pct": 32.94662938093958
+          "sdcr_pct": 33.05379970356792
         },
         {
           "qb_id": "00-0021429",
           "rank": 35,
-          "sdcr_pct": 33.59875198901855
+          "sdcr_pct": 33.6584138663323
         },
         {
           "qb_id": "00-0021678",
           "rank": 15,
-          "sdcr_pct": 34.33822495876815
+          "sdcr_pct": 34.347548280288635
         },
         {
           "qb_id": "00-0022787",
           "rank": 34,
-          "sdcr_pct": 33.620353971423896
+          "sdcr_pct": 33.6785544006545
         },
         {
           "qb_id": "00-0022803",
           "rank": 2,
-          "sdcr_pct": 36.304343176702005
+          "sdcr_pct": 36.17193924308696
         },
         {
           "qb_id": "00-0022924",
           "rank": 1,
-          "sdcr_pct": 36.60363255000196
+          "sdcr_pct": 36.4639941020831
         },
         {
           "qb_id": "00-0022942",
           "rank": 56,
-          "sdcr_pct": 31.966834751857633
+          "sdcr_pct": 32.09368180149621
         },
         {
           "qb_id": "00-0023436",
           "rank": 66,
-          "sdcr_pct": 31.153809884047035
+          "sdcr_pct": 31.383751698886687
         },
         {
           "qb_id": "00-0023459",
-          "rank": 24,
-          "sdcr_pct": 33.95283592509172
+          "rank": 23,
+          "sdcr_pct": 33.989133156148675
         },
         {
           "qb_id": "00-0023460",
           "rank": 63,
-          "sdcr_pct": 31.515956593367804
+          "sdcr_pct": 31.710516470935175
         },
         {
           "qb_id": "00-0023662",
-          "rank": 38,
-          "sdcr_pct": 33.447787180431234
+          "rank": 39,
+          "sdcr_pct": 33.52484283766197
         },
         {
           "qb_id": "00-0023682",
           "rank": 49,
-          "sdcr_pct": 32.73610617421377
+          "sdcr_pct": 32.85561576647572
         },
         {
           "qb_id": "00-0024226",
           "rank": 4,
-          "sdcr_pct": 35.191041543406264
+          "sdcr_pct": 35.12663276593353
         },
         {
           "qb_id": "00-0026143",
-          "rank": 7,
-          "sdcr_pct": 35.164939790912655
+          "rank": 5,
+          "sdcr_pct": 35.12432327585719
         },
         {
           "qb_id": "00-0026158",
-          "rank": 51,
-          "sdcr_pct": 32.44551511250957
+          "rank": 50,
+          "sdcr_pct": 32.84409899638289
         },
         {
           "qb_id": "00-0026498",
           "rank": 31,
-          "sdcr_pct": 33.683929492633624
+          "sdcr_pct": 33.725337897186634
         },
         {
           "qb_id": "00-0027939",
           "rank": 26,
-          "sdcr_pct": 33.89785793489409
+          "sdcr_pct": 33.92966381529511
         },
         {
           "qb_id": "00-0027973",
-          "rank": 43,
-          "sdcr_pct": 33.01517519236729
+          "rank": 41,
+          "sdcr_pct": 33.43876464833194
         },
         {
           "qb_id": "00-0029263",
-          "rank": 59,
-          "sdcr_pct": 31.687260881808648
+          "rank": 60,
+          "sdcr_pct": 31.871007536020585
         },
         {
           "qb_id": "00-0029604",
-          "rank": 16,
-          "sdcr_pct": 34.26126968029253
+          "rank": 19,
+          "sdcr_pct": 34.12298775110527
         },
         {
           "qb_id": "00-0029701",
-          "rank": 17,
-          "sdcr_pct": 34.21010405356802
+          "rank": 16,
+          "sdcr_pct": 34.214252838730744
         },
         {
           "qb_id": "00-0030565",
           "rank": 11,
-          "sdcr_pct": 34.857775331311046
+          "sdcr_pct": 34.82751143718684
         },
         {
           "qb_id": "00-0031280",
           "rank": 12,
-          "sdcr_pct": 34.75926482013814
+          "sdcr_pct": 34.737296483464895
         },
         {
           "qb_id": "00-0031407",
-          "rank": 60,
-          "sdcr_pct": 31.682149009501725
+          "rank": 59,
+          "sdcr_pct": 31.880392124246747
         },
         {
           "qb_id": "00-0031503",
           "rank": 27,
-          "sdcr_pct": 33.87357225453553
+          "sdcr_pct": 33.908445267599454
         },
         {
           "qb_id": "00-0032268",
-          "rank": 19,
-          "sdcr_pct": 34.114595858036566
+          "rank": 18,
+          "sdcr_pct": 34.13303394503136
         },
         {
           "qb_id": "00-0032950",
           "rank": 46,
-          "sdcr_pct": 32.911502070780415
+          "sdcr_pct": 33.012707214608184
         },
         {
           "qb_id": "00-0033077",
-          "rank": 5,
-          "sdcr_pct": 35.17447827286505
+          "rank": 7,
+          "sdcr_pct": 35.11233361688974
         },
         {
           "qb_id": "00-0033106",
           "rank": 20,
-          "sdcr_pct": 34.08869207182264
+          "sdcr_pct": 34.116675318260015
         },
         {
           "qb_id": "00-0033119",
           "rank": 62,
-          "sdcr_pct": 31.58238790646861
+          "sdcr_pct": 31.786056968776222
         },
         {
           "qb_id": "00-0033537",
-          "rank": 41,
-          "sdcr_pct": 33.28452937762513
+          "rank": 42,
+          "sdcr_pct": 33.370164421002634
         },
         {
           "qb_id": "00-0033873",
           "rank": 22,
-          "sdcr_pct": 34.014610002437
+          "sdcr_pct": 34.03090185850101
         },
         {
           "qb_id": "00-0034796",
           "rank": 28,
-          "sdcr_pct": 33.82549095802238
+          "sdcr_pct": 33.88012300345252
         },
         {
           "qb_id": "00-0034855",
-          "rank": 37,
-          "sdcr_pct": 33.505832677084655
+          "rank": 38,
+          "sdcr_pct": 33.57520577936922
         },
         {
           "qb_id": "00-0034857",
-          "rank": 40,
-          "sdcr_pct": 33.28988355172835
+          "rank": 37,
+          "sdcr_pct": 33.58581823350954
         },
         {
           "qb_id": "00-0034869",
           "rank": 21,
-          "sdcr_pct": 34.07931005280029
+          "sdcr_pct": 34.10864036352279
         },
         {
           "qb_id": "00-0035228",
-          "rank": 39,
-          "sdcr_pct": 33.35932860170547
+          "rank": 40,
+          "sdcr_pct": 33.44161117298072
         },
         {
           "qb_id": "00-0035710",
           "rank": 36,
-          "sdcr_pct": 33.57286300033644
+          "sdcr_pct": 33.637896666693976
         },
         {
           "qb_id": "00-0036355",
-          "rank": 32,
-          "sdcr_pct": 33.64333381207921
+          "rank": 33,
+          "sdcr_pct": 33.692703688996026
         },
         {
           "qb_id": "00-0036442",
-          "rank": 33,
-          "sdcr_pct": 33.633266586960346
+          "rank": 32,
+          "sdcr_pct": 33.695767610092766
         },
         {
           "qb_id": "00-0036971",
           "rank": 54,
-          "sdcr_pct": 32.308068693528824
+          "sdcr_pct": 32.47030819799171
         },
         {
           "qb_id": "00-0039150",
-          "rank": 42,
-          "sdcr_pct": 33.14679000549953
+          "rank": 43,
+          "sdcr_pct": 33.2505374838818
         }
       ],
       "equal_qb": [
         {
           "qb_id": "00-0001361",
           "rank": 52,
-          "sdcr_pct": 32.04528042794318
+          "sdcr_pct": 32.20098126638381
         },
         {
           "qb_id": "00-0001823",
-          "rank": 23,
-          "sdcr_pct": 33.54780695361269
+          "rank": 24,
+          "sdcr_pct": 33.588912351104355
         },
         {
           "qb_id": "00-0002110",
           "rank": 67,
-          "sdcr_pct": 30.348496367582023
+          "sdcr_pct": 30.63228720064271
         },
         {
           "qb_id": "00-0003292",
-          "rank": 50,
-          "sdcr_pct": 32.19289531742208
+          "rank": 51,
+          "sdcr_pct": 32.33194260856184
         },
         {
           "qb_id": "00-0004161",
-          "rank": 10,
-          "sdcr_pct": 34.61084310163659
+          "rank": 9,
+          "sdcr_pct": 34.5680860738103
         },
         {
           "qb_id": "00-0005106",
           "rank": 29,
-          "sdcr_pct": 33.34470917901647
+          "sdcr_pct": 33.40394387614719
         },
         {
           "qb_id": "00-0005741",
           "rank": 13,
-          "sdcr_pct": 34.210100293387924
+          "sdcr_pct": 34.19995844206588
         },
         {
           "qb_id": "00-0005755",
           "rank": 65,
-          "sdcr_pct": 30.833289548774403
+          "sdcr_pct": 31.079704777642046
         },
         {
           "qb_id": "00-0006355",
           "rank": 8,
-          "sdcr_pct": 34.61670202282839
+          "sdcr_pct": 34.58598713854081
         },
         {
           "qb_id": "00-0006423",
           "rank": 25,
-          "sdcr_pct": 33.52084906782104
+          "sdcr_pct": 33.567993599477305
         },
         {
           "qb_id": "00-0007091",
           "rank": 57,
-          "sdcr_pct": 31.449757439173844
+          "sdcr_pct": 31.651438760747375
         },
         {
           "qb_id": "00-0008442",
           "rank": 58,
-          "sdcr_pct": 31.30824883934933
+          "sdcr_pct": 31.522316161554688
         },
         {
           "qb_id": "00-0009311",
           "rank": 53,
-          "sdcr_pct": 32.03591226568099
+          "sdcr_pct": 32.1911358448555
         },
         {
           "qb_id": "00-0010346",
           "rank": 6,
-          "sdcr_pct": 34.755345647798585
+          "sdcr_pct": 34.71358687760077
         },
         {
           "qb_id": "00-0011022",
           "rank": 64,
-          "sdcr_pct": 30.859088410060426
+          "sdcr_pct": 31.09429591340162
         },
         {
           "qb_id": "00-0011024",
-          "rank": 18,
-          "sdcr_pct": 33.73286269368323
+          "rank": 17,
+          "sdcr_pct": 33.757091166749106
         },
         {
           "qb_id": "00-0013042",
           "rank": 48,
-          "sdcr_pct": 32.360031860286135
+          "sdcr_pct": 32.491437887683276
         },
         {
           "qb_id": "00-0017200",
           "rank": 61,
-          "sdcr_pct": 31.200741444275586
+          "sdcr_pct": 31.4210217254143
         },
         {
           "qb_id": "00-0019559",
           "rank": 45,
-          "sdcr_pct": 32.51780356609533
+          "sdcr_pct": 32.64001408978143
         },
         {
           "qb_id": "00-0019596",
           "rank": 3,
-          "sdcr_pct": 35.677103083739865
+          "sdcr_pct": 35.57685439065684
         },
         {
           "qb_id": "00-0019599",
           "rank": 30,
-          "sdcr_pct": 33.31311767865121
+          "sdcr_pct": 33.377131639164794
         },
         {
           "qb_id": "00-0020245",
           "rank": 14,
-          "sdcr_pct": 34.13543387850321
+          "sdcr_pct": 34.1278321858255
         },
         {
           "qb_id": "00-0020531",
-          "rank": 9,
-          "sdcr_pct": 34.61236603150702
+          "rank": 10,
+          "sdcr_pct": 34.557790486139425
         },
         {
           "qb_id": "00-0020608",
           "rank": 55,
-          "sdcr_pct": 31.766610128738225
+          "sdcr_pct": 31.942290992735366
         },
         {
           "qb_id": "00-0021206",
           "rank": 47,
-          "sdcr_pct": 32.49275861554455
+          "sdcr_pct": 32.61463614681118
         },
         {
           "qb_id": "00-0021231",
           "rank": 44,
-          "sdcr_pct": 32.54753295655337
+          "sdcr_pct": 32.665157765229225
         },
         {
           "qb_id": "00-0021429",
           "rank": 35,
-          "sdcr_pct": 33.19541340423401
+          "sdcr_pct": 33.26584956036095
         },
         {
           "qb_id": "00-0021678",
           "rank": 15,
-          "sdcr_pct": 33.93034480473256
+          "sdcr_pct": 33.95073694611042
         },
         {
           "qb_id": "00-0022787",
           "rank": 34,
-          "sdcr_pct": 33.217011099442004
+          "sdcr_pct": 33.285971932149295
         },
         {
           "qb_id": "00-0022803",
           "rank": 2,
-          "sdcr_pct": 35.884919300699536
+          "sdcr_pct": 35.76432419594463
         },
         {
           "qb_id": "00-0022924",
           "rank": 1,
-          "sdcr_pct": 36.18256123975664
+          "sdcr_pct": 36.054746531408725
         },
         {
           "qb_id": "00-0022942",
           "rank": 56,
-          "sdcr_pct": 31.573982551871165
+          "sdcr_pct": 31.711171159684742
         },
         {
           "qb_id": "00-0023436",
           "rank": 66,
-          "sdcr_pct": 30.766763642012286
+          "sdcr_pct": 31.006265645142474
         },
         {
           "qb_id": "00-0023459",
-          "rank": 24,
-          "sdcr_pct": 33.54721028060943
+          "rank": 23,
+          "sdcr_pct": 33.594436867782306
         },
         {
           "qb_id": "00-0023460",
           "rank": 63,
-          "sdcr_pct": 31.126448626942814
+          "sdcr_pct": 31.330826010261468
         },
         {
           "qb_id": "00-0023662",
-          "rank": 38,
-          "sdcr_pct": 33.04555331111455
+          "rank": 39,
+          "sdcr_pct": 33.13324718166749
         },
         {
           "qb_id": "00-0023682",
           "rank": 49,
-          "sdcr_pct": 32.33834790440373
+          "sdcr_pct": 32.46823352551482
         },
         {
           "qb_id": "00-0024226",
           "rank": 4,
-          "sdcr_pct": 34.77806940755181
+          "sdcr_pct": 34.725137252671715
         },
         {
           "qb_id": "00-0026143",
-          "rank": 7,
-          "sdcr_pct": 34.75188541798448
+          "rank": 5,
+          "sdcr_pct": 34.72264462794819
         },
         {
           "qb_id": "00-0026158",
-          "rank": 51,
-          "sdcr_pct": 32.04951531410652
+          "rank": 50,
+          "sdcr_pct": 32.456663089923325
         },
         {
           "qb_id": "00-0026498",
           "rank": 31,
-          "sdcr_pct": 33.279880306454615
+          "sdcr_pct": 33.33220526361031
         },
         {
           "qb_id": "00-0027939",
           "rank": 26,
-          "sdcr_pct": 33.49262780883808
+          "sdcr_pct": 33.53538271419112
         },
         {
           "qb_id": "00-0027973",
-          "rank": 43,
-          "sdcr_pct": 32.61554344159075
+          "rank": 41,
+          "sdcr_pct": 33.04757007483139
         },
         {
           "qb_id": "00-0029263",
-          "rank": 59,
-          "sdcr_pct": 31.296409954963433
+          "rank": 60,
+          "sdcr_pct": 31.490085579585536
         },
         {
           "qb_id": "00-0029604",
-          "rank": 16,
-          "sdcr_pct": 33.853745709872996
+          "rank": 19,
+          "sdcr_pct": 33.72745511151677
         },
         {
           "qb_id": "00-0029701",
-          "rank": 17,
-          "sdcr_pct": 33.80299401057412
+          "rank": 16,
+          "sdcr_pct": 33.81824853851943
         },
         {
           "qb_id": "00-0030565",
           "rank": 11,
-          "sdcr_pct": 34.446807590209296
+          "sdcr_pct": 34.42782742715666
         },
         {
           "qb_id": "00-0031280",
           "rank": 12,
-          "sdcr_pct": 34.34874362143713
+          "sdcr_pct": 34.33803671104019
         },
         {
           "qb_id": "00-0031407",
-          "rank": 60,
-          "sdcr_pct": 31.291516373803606
+          "rank": 59,
+          "sdcr_pct": 31.499558561998363
         },
         {
           "qb_id": "00-0031503",
           "rank": 27,
-          "sdcr_pct": 33.468546653659935
+          "sdcr_pct": 33.51434085313024
         },
         {
           "qb_id": "00-0032268",
-          "rank": 19,
-          "sdcr_pct": 33.708103002203615
+          "rank": 18,
+          "sdcr_pct": 33.737555856797556
         },
         {
           "qb_id": "00-0032950",
           "rank": 46,
-          "sdcr_pct": 32.51265390872693
+          "sdcr_pct": 32.624348113413944
         },
         {
           "qb_id": "00-0033077",
-          "rank": 5,
-          "sdcr_pct": 34.76160704489938
+          "rank": 7,
+          "sdcr_pct": 34.71092601103402
         },
         {
           "qb_id": "00-0033106",
           "rank": 20,
-          "sdcr_pct": 33.68235501662281
+          "sdcr_pct": 33.72129539789779
         },
         {
           "qb_id": "00-0033119",
           "rank": 62,
-          "sdcr_pct": 31.1923827137434
+          "sdcr_pct": 31.405818431475886
         },
         {
           "qb_id": "00-0033537",
-          "rank": 41,
-          "sdcr_pct": 32.88325546694163
+          "rank": 42,
+          "sdcr_pct": 32.97948754653165
         },
         {
           "qb_id": "00-0033873",
           "rank": 22,
-          "sdcr_pct": 33.60873219791914
+          "sdcr_pct": 33.636055283444584
         },
         {
           "qb_id": "00-0034796",
           "rank": 28,
-          "sdcr_pct": 33.420892252866054
+          "sdcr_pct": 33.48630074550175
         },
         {
           "qb_id": "00-0034855",
-          "rank": 37,
-          "sdcr_pct": 33.103021883702766
+          "rank": 38,
+          "sdcr_pct": 33.18311800126284
         },
         {
           "qb_id": "00-0034857",
-          "rank": 40,
-          "sdcr_pct": 32.88850013002257
+          "rank": 37,
+          "sdcr_pct": 33.193706993917694
         },
         {
           "qb_id": "00-0034869",
           "rank": 21,
-          "sdcr_pct": 33.67309776982149
+          "sdcr_pct": 33.71336532231531
         },
         {
           "qb_id": "00-0035228",
-          "rank": 39,
-          "sdcr_pct": 32.95757181525259
+          "rank": 40,
+          "sdcr_pct": 33.05047424522903
         },
         {
           "qb_id": "00-0035710",
           "rank": 36,
-          "sdcr_pct": 33.16978281918874
+          "sdcr_pct": 33.245540423745226
         },
         {
           "qb_id": "00-0036355",
-          "rank": 32,
-          "sdcr_pct": 33.23976521318689
+          "rank": 33,
+          "sdcr_pct": 33.2999657942821
         },
         {
           "qb_id": "00-0036442",
-          "rank": 33,
-          "sdcr_pct": 33.22984112796268
+          "rank": 32,
+          "sdcr_pct": 33.30307578633413
         },
         {
           "qb_id": "00-0036971",
           "rank": 54,
-          "sdcr_pct": 31.91317846452905
+          "sdcr_pct": 32.085493257002476
         },
         {
           "qb_id": "00-0039150",
-          "rank": 42,
-          "sdcr_pct": 32.74645630400719
+          "rank": 43,
+          "sdcr_pct": 32.860673635717994
         }
       ],
       "modern_2020_2026": [
         {
           "qb_id": "00-0001361",
           "rank": 52,
-          "sdcr_pct": 35.135895786908435
+          "sdcr_pct": 35.33011446156928
         },
         {
           "qb_id": "00-0001823",
           "rank": 24,
-          "sdcr_pct": 36.7113291610645
+          "sdcr_pct": 36.785561095673174
         },
         {
           "qb_id": "00-0002110",
           "rank": 67,
-          "sdcr_pct": 33.348556110135476
+          "sdcr_pct": 33.67806533439599
         },
         {
           "qb_id": "00-0003292",
-          "rank": 50,
-          "sdcr_pct": 35.29137856616899
+          "rank": 51,
+          "sdcr_pct": 35.46804529687323
         },
         {
           "qb_id": "00-0004161",
-          "rank": 10,
-          "sdcr_pct": 37.82255060240479
+          "rank": 9,
+          "sdcr_pct": 37.80947480980591
         },
         {
           "qb_id": "00-0005106",
           "rank": 29,
-          "sdcr_pct": 36.499868369497854
+          "sdcr_pct": 36.592876596919425
         },
         {
           "qb_id": "00-0005741",
           "rank": 13,
-          "sdcr_pct": 37.40364014295403
+          "sdcr_pct": 37.42452252736301
         },
         {
           "qb_id": "00-0005755",
           "rank": 65,
-          "sdcr_pct": 33.85994331235032
+          "sdcr_pct": 34.14987121831983
         },
         {
           "qb_id": "00-0006355",
           "rank": 8,
-          "sdcr_pct": 37.82844151209526
+          "sdcr_pct": 37.827971233607336
         },
         {
           "qb_id": "00-0006423",
           "rank": 25,
-          "sdcr_pct": 36.682606071263926
+          "sdcr_pct": 36.76322475096099
         },
         {
           "qb_id": "00-0007091",
           "rank": 57,
-          "sdcr_pct": 34.509339412414896
+          "sdcr_pct": 34.75201118832446
         },
         {
           "qb_id": "00-0008442",
           "rank": 58,
-          "sdcr_pct": 34.36028589911556
+          "sdcr_pct": 34.616032545931816
         },
         {
           "qb_id": "00-0009311",
           "rank": 53,
-          "sdcr_pct": 35.12618847227029
+          "sdcr_pct": 35.31988838280326
         },
         {
           "qb_id": "00-0010346",
           "rank": 6,
-          "sdcr_pct": 37.974173033605084
+          "sdcr_pct": 37.96209299524564
         },
         {
           "qb_id": "00-0011022",
           "rank": 64,
-          "sdcr_pct": 33.88765828106693
+          "sdcr_pct": 34.16570224191291
         },
         {
           "qb_id": "00-0011024",
-          "rank": 18,
-          "sdcr_pct": 36.904761414667455
+          "rank": 17,
+          "sdcr_pct": 36.96140833396429
         },
         {
           "qb_id": "00-0013042",
           "rank": 48,
-          "sdcr_pct": 35.466133225487354
+          "sdcr_pct": 35.6348808227612
         },
         {
           "qb_id": "00-0017200",
           "rank": 61,
-          "sdcr_pct": 34.24718138039917
+          "sdcr_pct": 34.509476454693115
         },
         {
           "qb_id": "00-0019559",
           "rank": 45,
-          "sdcr_pct": 35.63178207941806
+          "sdcr_pct": 35.790876490983116
         },
         {
           "qb_id": "00-0019596",
           "rank": 3,
-          "sdcr_pct": 38.93584034538268
+          "sdcr_pct": 38.86314795014301
         },
         {
           "qb_id": "00-0019599",
           "rank": 30,
-          "sdcr_pct": 36.465442597464694
+          "sdcr_pct": 36.56363405768466
         },
         {
           "qb_id": "00-0020245",
           "rank": 14,
-          "sdcr_pct": 37.325981810049896
+          "sdcr_pct": 37.349438807208266
         },
         {
           "qb_id": "00-0020531",
-          "rank": 9,
-          "sdcr_pct": 37.82587564977806
+          "rank": 10,
+          "sdcr_pct": 37.80023124009728
         },
         {
           "qb_id": "00-0020608",
           "rank": 55,
-          "sdcr_pct": 34.842431947413274
+          "sdcr_pct": 35.057742731473915
         },
         {
           "qb_id": "00-0021206",
           "rank": 47,
-          "sdcr_pct": 35.605553200948805
+          "sdcr_pct": 35.764289677788554
         },
         {
           "qb_id": "00-0021231",
           "rank": 44,
-          "sdcr_pct": 35.66327459348303
+          "sdcr_pct": 35.817516774261456
         },
         {
           "qb_id": "00-0021429",
           "rank": 35,
-          "sdcr_pct": 36.34328065747818
+          "sdcr_pct": 36.44802216485844
         },
         {
           "qb_id": "00-0021678",
           "rank": 15,
-          "sdcr_pct": 37.112075422348276
+          "sdcr_pct": 37.164661667363156
         },
         {
           "qb_id": "00-0022787",
           "rank": 34,
-          "sdcr_pct": 36.364642900807354
+          "sdcr_pct": 36.46801704952561
         },
         {
           "qb_id": "00-0022803",
           "rank": 2,
-          "sdcr_pct": 39.15163060210412
+          "sdcr_pct": 39.057947395934974
         },
         {
           "qb_id": "00-0022924",
           "rank": 1,
-          "sdcr_pct": 39.46116826238562
+          "sdcr_pct": 39.360171635691366
         },
         {
           "qb_id": "00-0022942",
           "rank": 56,
-          "sdcr_pct": 34.64269726954628
+          "sdcr_pct": 34.81716494397109
         },
         {
           "qb_id": "00-0023436",
           "rank": 66,
-          "sdcr_pct": 33.790473626033965
+          "sdcr_pct": 34.07304814288725
         },
         {
           "qb_id": "00-0023459",
           "rank": 23,
-          "sdcr_pct": 36.712363607130186
+          "sdcr_pct": 36.7927802070615
         },
         {
           "qb_id": "00-0023460",
           "rank": 63,
-          "sdcr_pct": 34.16901288810873
+          "sdcr_pct": 34.414568773759335
         },
         {
           "qb_id": "00-0023662",
-          "rank": 38,
-          "sdcr_pct": 36.18481322426297
+          "rank": 39,
+          "sdcr_pct": 36.307815835993786
         },
         {
           "qb_id": "00-0023682",
           "rank": 49,
-          "sdcr_pct": 35.44401767156059
+          "sdcr_pct": 35.6110794261659
         },
         {
           "qb_id": "00-0024226",
           "rank": 4,
-          "sdcr_pct": 37.9974682599542
+          "sdcr_pct": 37.97379667619126
         },
         {
           "qb_id": "00-0026143",
-          "rank": 7,
-          "sdcr_pct": 37.97239006628823
+          "rank": 5,
+          "sdcr_pct": 37.9731472068127
         },
         {
           "qb_id": "00-0026158",
-          "rank": 51,
-          "sdcr_pct": 35.142131916834096
+          "rank": 50,
+          "sdcr_pct": 35.60022574415024
         },
         {
           "qb_id": "00-0026498",
           "rank": 31,
-          "sdcr_pct": 36.43343704776613
+          "sdcr_pct": 36.51901437859924
         },
         {
           "qb_id": "00-0027939",
           "rank": 26,
-          "sdcr_pct": 36.65471203455187
+          "sdcr_pct": 36.73050191850788
         },
         {
           "qb_id": "00-0027973",
-          "rank": 43,
-          "sdcr_pct": 35.73551655588341
+          "rank": 41,
+          "sdcr_pct": 36.21946302503333
         },
         {
           "qb_id": "00-0029263",
-          "rank": 59,
-          "sdcr_pct": 34.34960329669078
+          "rank": 60,
+          "sdcr_pct": 34.58365385896099
         },
         {
           "qb_id": "00-0029604",
-          "rank": 16,
-          "sdcr_pct": 37.03306092326037
+          "rank": 19,
+          "sdcr_pct": 36.932078868347844
         },
         {
           "qb_id": "00-0029701",
-          "rank": 17,
-          "sdcr_pct": 36.97901711955417
+          "rank": 16,
+          "sdcr_pct": 37.02617516962261
         },
         {
           "qb_id": "00-0030565",
           "rank": 11,
-          "sdcr_pct": 37.65134859543331
+          "sdcr_pct": 37.66302191633948
         },
         {
           "qb_id": "00-0031280",
           "rank": 12,
-          "sdcr_pct": 37.55027894754417
+          "sdcr_pct": 37.57037865819537
         },
         {
           "qb_id": "00-0031407",
-          "rank": 60,
-          "sdcr_pct": 34.34268491368431
+          "rank": 59,
+          "sdcr_pct": 34.592089704931745
         },
         {
           "qb_id": "00-0031503",
           "rank": 27,
-          "sdcr_pct": 36.62899091828219
+          "sdcr_pct": 36.70802557366939
         },
         {
           "qb_id": "00-0032268",
-          "rank": 19,
-          "sdcr_pct": 36.87946082843253
+          "rank": 18,
+          "sdcr_pct": 36.9414851563144
         },
         {
           "qb_id": "00-0032950",
           "rank": 46,
-          "sdcr_pct": 35.62647621349458
+          "sdcr_pct": 35.77451828779091
         },
         {
           "qb_id": "00-0033077",
-          "rank": 5,
-          "sdcr_pct": 37.98025523517665
+          "rank": 7,
+          "sdcr_pct": 37.958928815805706
         },
         {
           "qb_id": "00-0033106",
           "rank": 20,
-          "sdcr_pct": 36.85255796578456
+          "sdcr_pct": 36.92449731104619
         },
         {
           "qb_id": "00-0033119",
           "rank": 62,
-          "sdcr_pct": 34.23884303964043
+          "sdcr_pct": 34.49386885326838
         },
         {
           "qb_id": "00-0033537",
-          "rank": 41,
-          "sdcr_pct": 36.0154466415189
+          "rank": 42,
+          "sdcr_pct": 36.14727292125216
         },
         {
           "qb_id": "00-0033873",
           "rank": 22,
-          "sdcr_pct": 36.775502023720904
+          "sdcr_pct": 36.835258078876606
         },
         {
           "qb_id": "00-0034796",
           "rank": 28,
-          "sdcr_pct": 36.57788026868498
+          "sdcr_pct": 36.677609839000404
         },
         {
           "qb_id": "00-0034855",
-          "rank": 37,
-          "sdcr_pct": 36.24704372908174
+          "rank": 38,
+          "sdcr_pct": 36.3618188141207
         },
         {
           "qb_id": "00-0034857",
-          "rank": 40,
-          "sdcr_pct": 36.02166847518513
+          "rank": 37,
+          "sdcr_pct": 36.372478830045054
         },
         {
           "qb_id": "00-0034869",
           "rank": 21,
-          "sdcr_pct": 36.84223148185451
+          "sdcr_pct": 36.915646861829465
         },
         {
           "qb_id": "00-0035228",
-          "rank": 39,
-          "sdcr_pct": 36.09341259815247
+          "rank": 40,
+          "sdcr_pct": 36.22174845893797
         },
         {
           "qb_id": "00-0035710",
           "rank": 36,
-          "sdcr_pct": 36.31551613569987
+          "sdcr_pct": 36.42595454113521
         },
         {
           "qb_id": "00-0036355",
-          "rank": 32,
-          "sdcr_pct": 36.38925636791912
+          "rank": 33,
+          "sdcr_pct": 36.483342572167395
         },
         {
           "qb_id": "00-0036442",
-          "rank": 33,
-          "sdcr_pct": 36.37809585476717
+          "rank": 32,
+          "sdcr_pct": 36.48594702411657
         },
         {
           "qb_id": "00-0036971",
           "rank": 54,
-          "sdcr_pct": 34.99696169421831
+          "sdcr_pct": 35.20866164226001
         },
         {
           "qb_id": "00-0039150",
-          "rank": 42,
-          "sdcr_pct": 35.871439855354
+          "rank": 43,
+          "sdcr_pct": 36.02219117052034
         }
       ]
     },
-    "disclosure": "Trailing sCDCR is exploratory: the exact reference-rank invariance check failed; the aggregate scientific rank-stability result remains false. All other required rank-stability and core checks passed. Independently validated core outputs are publishable under a policy adopted after review of Classifier #156.",
+    "disclosure": "The trailing sCDCR rank-stability criteria passed for this snapshot; publication still retains the separately reported predictive checks.",
     "scope_guardrail": "This trailing-scope audit does not establish reference-rank invariance for overall rankings or every historical trajectory snapshot.",
     "uncertainty_guardrail": "Point-estimate ranks are uncertain; retain observed CDCR and uncertainty intervals. Mixed predictive scores do not permit predictive improvement claims."
   },
@@ -1132,19 +1130,19 @@
     }
   },
   "frozen_dataset": {
-    "literal_final_previability_opportunities": 4713,
-    "final_team_game_opportunities": 4654,
+    "literal_final_previability_opportunities": 4722,
+    "final_team_game_opportunities": 4663,
     "viability_fallback_opportunities_selected": 145,
     "team_games_becoming_no_opportunity": 59,
     "desperation_drives_skipped": 204,
-    "conversions": 1848,
-    "failures": 2629,
+    "conversions": 1851,
+    "failures": 2635,
     "nd_k": 93,
     "manual_review": 84,
-    "resolved_qb_attribution": 4600,
+    "resolved_qb_attribution": 4609,
     "manual_qb_attribution": 54,
-    "qualifying_drive_candidates": 12972,
-    "clutch_response_events": 4286,
+    "qualifying_drive_candidates": 12999,
+    "clutch_response_events": 4292,
     "resolved_qbs_with_response_events": 273
   },
   "xcdcr_publication_readiness": {
@@ -1156,41 +1154,41 @@
       "bucket_vs_qbx_rank_spearman_ge_0_90": true,
       "all_pass": true
     },
-    "bucket_brier": 0.1865247926,
-    "bucket_log_loss": 0.549716622,
-    "bucket_ece_pp": 1.323,
-    "bucket_calibration_slope": 0.998103,
-    "bucket_vs_spline_cae_rank_spearman": 0.99,
-    "bucket_vs_qb_season_excluded_cae_rank_spearman": 0.9997,
+    "bucket_brier": 0.1865419351,
+    "bucket_log_loss": 0.5497576534,
+    "bucket_ece_pp": 1.295,
+    "bucket_calibration_slope": 0.998053,
+    "bucket_vs_spline_cae_rank_spearman": 0.991,
+    "bucket_vs_qb_season_excluded_cae_rank_spearman": 0.9996,
     "cae_positive_95_ci_qbs": 7,
     "cae_negative_95_ci_qbs": 3
   },
   "sdcr_publication_readiness": {
-    "rank_stability_pass": false,
+    "rank_stability_pass": true,
     "assessment_scope": "trailing",
-    "reference_rank_invariant": false,
+    "reference_rank_invariant": true,
     "readiness_flags": {
       "bucket_rank_spearman_ge_0_90": true,
       "spline_rank_spearman_ge_0_90": true,
       "half_sigma_rank_spearman_ge_0_90": true,
       "double_sigma_rank_spearman_ge_0_90": true,
       "all_variant_top10_overlap_ge_7": true,
-      "reference_rank_invariant": false,
+      "reference_rank_invariant": true,
       "heldout_qb_effect_brier_not_worse": true,
       "heldout_qb_effect_logloss_not_worse": true,
-      "all_pass": false
+      "all_pass": true
     },
     "publication_roles": {
-      "trailing": "exploratory",
+      "trailing": "descriptive_with_uncertainty",
       "overall": "reference_sensitivity_not_assessed_by_trailing_audit"
     },
     "predictive_increment_status": "SUPPORTED_ON_BOTH_PREDECLARED_SCORES",
     "predictive_claim_allowed": true,
-    "recommended_role": "exploratory_only",
-    "heldout_brier_change_pct_vs_calibrated_xcdcr": -0.05378423067177626,
-    "heldout_logloss_change_pct_vs_calibrated_xcdcr": -0.0169178510934722,
-    "predeclared_all_flags_pass": false,
-    "publication_rule": "Trailing sCDCR is exploratory: the exact reference-rank invariance check failed; the aggregate scientific rank-stability result remains false. All other required rank-stability and core checks passed. Independently validated core outputs are publishable under a policy adopted after review of Classifier #156. This trailing-scope audit does not establish reference-rank invariance for overall rankings or every historical trajectory snapshot. Point-estimate ranks are uncertain; retain observed CDCR and uncertainty intervals. Mixed predictive scores do not permit predictive improvement claims. Both predeclared predictive scores passed for the assessed scope."
+    "recommended_role": "descriptive_standardization_with_uncertainty",
+    "heldout_brier_change_pct_vs_calibrated_xcdcr": -0.03547549584829187,
+    "heldout_logloss_change_pct_vs_calibrated_xcdcr": -0.0016327401669161445,
+    "predeclared_all_flags_pass": true,
+    "publication_rule": "The trailing sCDCR rank-stability criteria passed for this snapshot; publication still retains the separately reported predictive checks. This trailing-scope audit does not establish reference-rank invariance for overall rankings or every historical trajectory snapshot. Point-estimate ranks are uncertain; retain observed CDCR and uncertainty intervals. Mixed predictive scores do not permit predictive improvement claims. Both predeclared predictive scores passed for the assessed scope."
   },
   "trajectory_publication_readiness": {
     "all_acceptance_gates_pass": true,
@@ -1198,32 +1196,32 @@
   },
   "literal_final_terminal_regime_evidence": {
     "note": "These diagnostics describe the literal-final decision regime used to train the viability model; they are intentionally validated against the preserved pre-viability baseline.",
-    "same_team_game_paired_clusters": 3397,
-    "go_rate_when_facing_fourth_terminal_pct": 56.65796344647519,
-    "go_rate_when_facing_fourth_earlier_q4_pct": 17.714504108541945,
-    "punt_when_facing_fourth_terminal_pct": 17.71105308964317,
-    "punt_when_facing_fourth_earlier_q4_pct": 61.112172749856676,
-    "paired_fourth_go_drive_diff_pp": 13.296255799935519,
+    "same_team_game_paired_clusters": 3405,
+    "go_rate_when_facing_fourth_terminal_pct": 56.68983492615117,
+    "go_rate_when_facing_fourth_earlier_q4_pct": 17.7053554412045,
+    "punt_when_facing_fourth_terminal_pct": 17.723718505647263,
+    "punt_when_facing_fourth_earlier_q4_pct": 61.139698875547936,
+    "paired_fourth_go_drive_diff_pp": 13.316411439759456,
     "paired_fourth_go_drive_ci95_pp": [
-      11.477420553149138,
-      15.027363079467879
+      11.54888818963709,
+      15.0534140969163
     ],
-    "paired_required_score_conversion_diff_pp": 9.319637775628356,
+    "paired_required_score_conversion_diff_pp": 9.302636179288161,
     "paired_required_score_conversion_ci95_pp": [
-      7.334824495002596,
-      11.241433267448867
+      7.352615201734144,
+      11.228541710369901
     ]
   },
   "supersession_sensitivity_decision": {
     "alternate_rule_status": "REJECTED_AS_PRIMARY_METRIC",
     "reason": "Preserving earlier successes while superseding earlier failures makes inclusion outcome-dependent and materially changes rankings.",
     "comparison_baseline": "literal-final pre-viability ledger",
-    "additional_successes_added": 2475,
-    "rank_spearman_vs_primary": 0.8400166997181923,
-    "mean_absolute_rank_change": 7.818181818181818,
+    "additional_successes_added": 2479,
+    "rank_spearman_vs_primary": 0.8403089447865567,
+    "mean_absolute_rank_change": 7.848484848484849,
     "qbs_move_10_plus": 19,
     "qbs_move_20_plus": 5,
-    "cae_rank_spearman": 0.7622795115332429,
+    "cae_rank_spearman": 0.7658699509445778,
     "qbs_cae_move_10_plus": 32
   },
   "external_crosswalk": {
@@ -1253,8 +1251,8 @@
       "qb_id": "00-0034857",
       "display_name": "Josh Allen",
       "clutch_response_events": 56,
-      "final_cdcr_conversions": 21,
-      "additional_successful_responses": 35,
+      "final_cdcr_conversions": 22,
+      "additional_successful_responses": 34,
       "first_season": 2018,
       "last_season": 2026
     },

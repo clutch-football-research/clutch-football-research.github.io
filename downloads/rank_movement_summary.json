@@ -9,9 +9,9 @@
     "same_rank": 3,
     "mean_signed_move": 0,
     "median_signed_move": 0.0,
-    "mean_absolute_move": 11.848,
+    "mean_absolute_move": 11.97,
     "median_absolute_move": 9.0,
-    "qbs_abs_move_10_plus": 32,
+    "qbs_abs_move_10_plus": 31,
     "qbs_abs_move_20_plus": 15,
     "qbs_abs_move_30_plus": 5
   },
@@ -84,12 +84,12 @@
     {
       "display_name": "Jameis Winston",
       "cdcr_rank": 37,
-      "kacsmar_raw_rank": 60,
-      "raw_to_cdcr_rank_move": 23,
+      "kacsmar_raw_rank": 59,
+      "raw_to_cdcr_rank_move": 22,
       "kacsmar_adjusted_rank": 55,
       "all_drive_conversion_rank": 62,
-      "adjustment_gap_reduction": 5,
-      "all_drive_gap_reduction": -2,
+      "adjustment_gap_reduction": 4,
+      "all_drive_gap_reduction": -3,
       "lost_go_ahead_games": 6,
       "cdcr_pct": 40.0,
       "raw_gwd_pct": 29.245
@@ -125,13 +125,26 @@
       "cdcr_rank": 17,
       "kacsmar_raw_rank": 38,
       "raw_to_cdcr_rank_move": 21,
-      "kacsmar_adjusted_rank": 35,
+      "kacsmar_adjusted_rank": 36,
       "all_drive_conversion_rank": 37,
-      "adjustment_gap_reduction": 3,
+      "adjustment_gap_reduction": 2,
       "all_drive_gap_reduction": 1,
       "lost_go_ahead_games": 6,
       "cdcr_pct": 48.387,
       "raw_gwd_pct": 37.778
+    },
+    {
+      "display_name": "Baker Mayfield",
+      "cdcr_rank": 46,
+      "kacsmar_raw_rank": 60,
+      "raw_to_cdcr_rank_move": 14,
+      "kacsmar_adjusted_rank": 54,
+      "all_drive_conversion_rank": 26,
+      "adjustment_gap_reduction": 6,
+      "all_drive_gap_reduction": -6,
+      "lost_go_ahead_games": 10,
+      "cdcr_pct": 36.364,
+      "raw_gwd_pct": 28.814
     },
     {
       "display_name": "Philip Rivers",
@@ -145,19 +158,6 @@
       "lost_go_ahead_games": 12,
       "cdcr_pct": 37.647,
       "raw_gwd_pct": 30.0
-    },
-    {
-      "display_name": "Baker Mayfield",
-      "cdcr_rank": 46,
-      "kacsmar_raw_rank": 59,
-      "raw_to_cdcr_rank_move": 13,
-      "kacsmar_adjusted_rank": 52,
-      "all_drive_conversion_rank": 22,
-      "adjustment_gap_reduction": 7,
-      "all_drive_gap_reduction": -11,
-      "lost_go_ahead_games": 10,
-      "cdcr_pct": 36.364,
-      "raw_gwd_pct": 29.31
     },
     {
       "display_name": "Drew Bledsoe",
@@ -212,17 +212,17 @@
       "raw_gwd_pct": 34.286
     },
     {
-      "display_name": "Bryce Young",
-      "cdcr_rank": 14,
-      "kacsmar_raw_rank": 21,
-      "raw_to_cdcr_rank_move": 7,
-      "kacsmar_adjusted_rank": 40,
-      "all_drive_conversion_rank": 21,
-      "adjustment_gap_reduction": -19,
-      "all_drive_gap_reduction": 0,
-      "lost_go_ahead_games": 3,
-      "cdcr_pct": 50.0,
-      "raw_gwd_pct": 42.424
+      "display_name": "Mike Vick",
+      "cdcr_rank": 29,
+      "kacsmar_raw_rank": 37,
+      "raw_to_cdcr_rank_move": 8,
+      "kacsmar_adjusted_rank": 28,
+      "all_drive_conversion_rank": 41,
+      "adjustment_gap_reduction": 7,
+      "all_drive_gap_reduction": -4,
+      "lost_go_ahead_games": 6,
+      "cdcr_pct": 43.75,
+      "raw_gwd_pct": 38.043
     }
   ],
   "top_negative_movers": [
@@ -253,6 +253,19 @@
       "raw_gwd_pct": 39.855
     },
     {
+      "display_name": "Matt Hasselbeck",
+      "cdcr_rank": 42,
+      "kacsmar_raw_rank": 15,
+      "raw_to_cdcr_rank_move": -27,
+      "kacsmar_adjusted_rank": 9,
+      "all_drive_conversion_rank": 31,
+      "adjustment_gap_reduction": -6,
+      "all_drive_gap_reduction": 16,
+      "lost_go_ahead_games": 9,
+      "cdcr_pct": 38.462,
+      "raw_gwd_pct": 44.262
+    },
+    {
       "display_name": "Kerry Collins",
       "cdcr_rank": 57,
       "kacsmar_raw_rank": 31,
@@ -266,27 +279,14 @@
       "raw_gwd_pct": 39.394
     },
     {
-      "display_name": "Matt Hasselbeck",
-      "cdcr_rank": 41,
-      "kacsmar_raw_rank": 15,
-      "raw_to_cdcr_rank_move": -26,
-      "kacsmar_adjusted_rank": 9,
-      "all_drive_conversion_rank": 31,
-      "adjustment_gap_reduction": -6,
-      "all_drive_gap_reduction": 16,
-      "lost_go_ahead_games": 9,
-      "cdcr_pct": 38.462,
-      "raw_gwd_pct": 44.262
-    },
-    {
       "display_name": "Brad Johnson",
       "cdcr_rank": 53,
       "kacsmar_raw_rank": 28,
       "raw_to_cdcr_rank_move": -25,
       "kacsmar_adjusted_rank": 32,
-      "all_drive_conversion_rank": 58,
+      "all_drive_conversion_rank": 59,
       "adjustment_gap_reduction": 4,
-      "all_drive_gap_reduction": 20,
+      "all_drive_gap_reduction": 19,
       "lost_go_ahead_games": 4,
       "cdcr_pct": 33.333,
       "raw_gwd_pct": 40.816
@@ -307,12 +307,12 @@
     {
       "display_name": "Russell Wilson",
       "cdcr_rank": 47,
-      "kacsmar_raw_rank": 25,
-      "raw_to_cdcr_rank_move": -22,
+      "kacsmar_raw_rank": 24,
+      "raw_to_cdcr_rank_move": -23,
       "kacsmar_adjusted_rank": 21,
       "all_drive_conversion_rank": 29,
-      "adjustment_gap_reduction": -4,
-      "all_drive_gap_reduction": 4,
+      "adjustment_gap_reduction": -3,
+      "all_drive_gap_reduction": 5,
       "lost_go_ahead_games": 13,
       "cdcr_pct": 36.232,
       "raw_gwd_pct": 41.589
@@ -323,25 +323,12 @@
       "kacsmar_raw_rank": 7,
       "raw_to_cdcr_rank_move": -19,
       "kacsmar_adjusted_rank": 25,
-      "all_drive_conversion_rank": 24,
+      "all_drive_conversion_rank": 22,
       "adjustment_gap_reduction": 18,
-      "all_drive_gap_reduction": 17,
+      "all_drive_gap_reduction": 15,
       "lost_go_ahead_games": 3,
       "cdcr_pct": 45.161,
       "raw_gwd_pct": 47.368
-    },
-    {
-      "display_name": "Dak Prescott",
-      "cdcr_rank": 29,
-      "kacsmar_raw_rank": 13,
-      "raw_to_cdcr_rank_move": -16,
-      "kacsmar_adjusted_rank": 24,
-      "all_drive_conversion_rank": 6,
-      "adjustment_gap_reduction": 11,
-      "all_drive_gap_reduction": -7,
-      "lost_go_ahead_games": 6,
-      "cdcr_pct": 43.75,
-      "raw_gwd_pct": 44.697
     },
     {
       "display_name": "Trevor Lawrence",
@@ -357,14 +344,27 @@
       "raw_gwd_pct": 36.364
     },
     {
+      "display_name": "Dak Prescott",
+      "cdcr_rank": 28,
+      "kacsmar_raw_rank": 13,
+      "raw_to_cdcr_rank_move": -15,
+      "kacsmar_adjusted_rank": 24,
+      "all_drive_conversion_rank": 6,
+      "adjustment_gap_reduction": 11,
+      "all_drive_gap_reduction": -7,
+      "lost_go_ahead_games": 6,
+      "cdcr_pct": 43.75,
+      "raw_gwd_pct": 44.697
+    },
+    {
       "display_name": "Jay Cutler",
       "cdcr_rank": 25,
       "kacsmar_raw_rank": 11,
       "raw_to_cdcr_rank_move": -14,
-      "kacsmar_adjusted_rank": 37,
-      "all_drive_conversion_rank": 27,
-      "adjustment_gap_reduction": 2,
-      "all_drive_gap_reduction": 12,
+      "kacsmar_adjusted_rank": 38,
+      "all_drive_conversion_rank": 25,
+      "adjustment_gap_reduction": 1,
+      "all_drive_gap_reduction": 14,
       "lost_go_ahead_games": 4,
       "cdcr_pct": 45.455,
       "raw_gwd_pct": 46.032
@@ -401,9 +401,9 @@
       "kacsmar_raw_rank": 43,
       "raw_to_cdcr_rank_move": -13,
       "kacsmar_adjusted_rank": 42,
-      "all_drive_conversion_rank": 57,
+      "all_drive_conversion_rank": 58,
       "adjustment_gap_reduction": -1,
-      "all_drive_gap_reduction": 12,
+      "all_drive_gap_reduction": 11,
       "lost_go_ahead_games": 4,
       "cdcr_pct": 32.258,
       "raw_gwd_pct": 36.17
